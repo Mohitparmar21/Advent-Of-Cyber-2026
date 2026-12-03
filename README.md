@@ -61,28 +61,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 23 | To be updated | Coming soon | ⬜ |
 | 24 | To be updated | Coming soon | ⬜ |
 
-Progress: 1 / 24 completed
-
-## 🔍 Day 01 – Who's Home?
-
-Room: Who's Home?
-
-Objective: Find out who's active in Wareville by assessing user accounts.
-
-### What I learned
-
-- Basic understanding of Operating Systems.
-- What user accounts are and why they matter.
-- How active user accounts help during system investigation.
-- Why user account assessment is important in cybersecurity.
-
-### Practical Work
-
-Add your room notes, commands, observations, and important findings here as you complete the challenge.
-
-### Screenshots / Proof
-
-Create a folder named `screenshots` and add your Day 1 room screenshots there.
+Progress: 2 / 24 completed
 
 
 
