@@ -39,7 +39,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 01 | Who's Home? | Operating Systems, User Accounts | ✅ |
 | 02 | Key Under the Mat | Password Techniques | ✅ |
 | 03 | Gone Phishing | Learn to spot phishing | ✅ |
-| 04 | To be updated | Coming soon | ⬜ |
+| 04 | /home Alone | basics of the Linux CLI | ✅ |
 | 05 | To be updated | Coming soon | ⬜ |
 | 06 | To be updated | Coming soon | ⬜ |
 | 07 | To be updated | Coming soon | ⬜ |
