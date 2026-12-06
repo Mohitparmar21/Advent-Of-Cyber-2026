@@ -40,7 +40,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 02 | Key Under the Mat | Password Techniques | ✅ |
 | 03 | Gone Phishing | Learn to spot phishing | ✅ |
 | 04 | /home Alone | basics of the Linux CLI | ✅ |
-| 05 | To be updated | Coming soon | ⬜ |
+| 05 | Open House | OSINT | ✅ |
 | 06 | To be updated | Coming soon | ⬜ |
 | 07 | To be updated | Coming soon | ⬜ |
 | 08 | To be updated | Coming soon | ⬜ |
