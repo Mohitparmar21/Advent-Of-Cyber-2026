@@ -41,7 +41,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 03 | Gone Phishing | Learn to spot phishing | ✅ |
 | 04 | /home Alone | basics of the Linux CLI | ✅ |
 | 05 | Open House | OSINT | ✅ |
-| 06 | To be updated | Coming soon | ⬜ |
+| 06 | hLLM Alone | Large Language Models | ✅ |
 | 07 | To be updated | Coming soon | ⬜ |
 | 08 | To be updated | Coming soon | ⬜ |
 | 09 | To be updated | Coming soon | ⬜ |
