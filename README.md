@@ -45,7 +45,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 07 | Home (Page) Alone | how the web works HTML,CSS,Javascript | ✅ |
 | 08 | Behind Every Door | take control of a website. | ✅ |
 | 09 | Next Door Neighbour | URL Change one number in a web address | ✅ |
-| 10 | To be updated | Coming soon | ⬜ |
+| 10 | Let Myself In |  SQL injection to bypass logins | ✅ |
 | 11 | To be updated | Coming soon | ⬜ |
 | 12 | To be updated | Coming soon | ⬜ |
 | 13 | To be updated | Coming soon | ⬜ |
