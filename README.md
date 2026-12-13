@@ -47,7 +47,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 09 | Next Door Neighbour | URL Change one number in a web address | ✅ |
 | 10 | Let Myself In |  SQL injection to bypass logins | ✅ |
 | 11 | Say the Magic Words | Prompt Injection | ✅ |
-| 12 | To be updated | Coming soon | ⬜ |
+| 12 | Last Cookie Standing | Race condition causing duplicate investigation tokens. | ✅ |
 | 13 | To be updated | Coming soon | ⬜ |
 | 14 | To be updated | Coming soon | ⬜ |
 | 15 | To be updated | Coming soon | ⬜ |
