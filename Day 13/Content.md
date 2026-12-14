@@ -1,3 +1,5 @@
+<img width="1912" height="387" alt="Day 13" src="https://github.com/user-attachments/assets/c3f50b1a-a770-4161-ac80-b7503ae84aae" />
+
 **Day : 13 Neighbourhood Watch**
 **Wareville has gone dark, but McSkidy's SOC is still online. Read the records sent by town systems and decide which alert needs further investigation.**
 
@@ -234,4 +236,53 @@ Ans : The controller heartbeat stopped
 3. What should McSkidy do with the alert?
 
 Ans : Escalate for investigation
+
+
+**Task : 5 From Lead to Hand-off**
+
+Escalating is not the end of McSkidy's job. Shifts change and cases pass between analysts, so the last thing she does is write a **hand-off**, a short note that lets the next person carry on without repeating her work.
+
+A good hand-off keeps two things apart: what we **observed** and what we have **concluded.** The observation is the evidence in front of us, and we can state it plainly. The conclusion, meaning who did this and why, is not something the current evidence supports, so we leave it out rather than guess. Naming an attacker we cannot prove would send the next analyst chasing the wrong lead, and that is far harder to undo than saying nothing.
+
+That gap is the difference between a lead and a confirmed incident. We can show that an unapproved destination was contacted three times and that the heartbeat stopped straight afterwards. We cannot yet show who made the connection, how they reached the controller, what travelled across it, or whether anything else was touched. Until those questions are answered, this is a strong lead and nothing more.
+
+McSkidy's note records three things:
+
+The **affected asset: GRID-TRAIN-01**
+The **useful observation:** it contacted an unapproved destination three times before its heartbeat stopped
+The **next action:** escalate for further investigation
+
+Assemble that note in Wareville Watch and submit it to finish the patrol. It does not claim that this activity caused the wider Wareville blackout, because that cause is not established here. McSkidy has a lead rather than a final answer, and the next Blue Team lessons can follow it into network traffic, system logs and other evidence.
+
+Once the hand-off is submitted, Wareville Watch closes the case and shows how the shift narrowed thousands of collected records down to one escalated alert. A flag appears alongside that summary, so let's submit it below to finish the room.
+
+**What's Next?**
+
+While McSkidy's lead passes to the next analyst, these free rooms take each part of her shift further:
+
+SOC Fundamentals: How a Security Operations Centre runs, from its people and processes to its tools.
+Introduction to SIEM: How a SIEM collects logs and raises alerts, in more depth than Wareville Watch.
+Intro to Logs: What logs record and how host and network sources differ.
+SOC L1 Alert Triage: How a first-line analyst works an alert from first look to decision.
+
+**Thirsty for More?**
+
+Enjoyed today's Advent of Cyber room? Keep your cyber learning journey going with a matching mobile exercise in the TryHackMe app! Check it out here.
+
+**Answer the questions below**
+
+1. At this point, is the grid activity a confirmed incident, or still a lead to investigate?
+
+Ans : lead
+
+2. Should the hand-off name who caused the activity?
+
+Ans : No
+
+3. Complete the patrol in Wareville Watch. What is the flag revealed on the case-closed screen?
+
+Ans : THM{EV1DENCE_B4_CL41MS}
+
+
+
 
