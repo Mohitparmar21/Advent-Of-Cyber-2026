@@ -48,7 +48,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 10 | Let Myself In |  SQL injection to bypass logins | ✅ |
 | 11 | Say the Magic Words | Prompt Injection | ✅ |
 | 12 | Last Cookie Standing | Race condition causing duplicate investigation tokens. | ✅ |
-| 13 | To be updated | Coming soon | ⬜ |
+| 13 | Neighbourhood Watch | Security Operations Centre (SOC)  | ✅ |
 | 14 | To be updated | Coming soon | ⬜ |
 | 15 | To be updated | Coming soon | ⬜ |
 | 16 | To be updated | Coming soon | ⬜ |
@@ -61,7 +61,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 23 | To be updated | Coming soon | ⬜ |
 | 24 | To be updated | Coming soon | ⬜ |
 
-Progress: 2 / 24 completed
+Progress: 13 / 24 completed
 
 
 
