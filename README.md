@@ -49,7 +49,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 11 | Say the Magic Words | Prompt Injection | ✅ |
 | 12 | Last Cookie Standing | Race condition causing duplicate investigation tokens. | ✅ |
 | 13 | Neighbourhood Watch | Security Operations Centre (SOC)  | ✅ |
-| 14 | To be updated | Coming soon | ⬜ |
+| 14 | The Pickpocket |  See how Malware Affects | ✅ |
 | 15 | To be updated | Coming soon | ⬜ |
 | 16 | To be updated | Coming soon | ⬜ |
 | 17 | To be updated | Coming soon | ⬜ |
