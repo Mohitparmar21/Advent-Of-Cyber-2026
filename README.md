@@ -50,7 +50,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 12 | Last Cookie Standing | Race condition causing duplicate investigation tokens. | ✅ |
 | 13 | Neighbourhood Watch | Security Operations Centre (SOC)  | ✅ |
 | 14 | The Pickpocket |  See how Malware Affects | ✅ |
-| 15 | To be updated | Coming soon | ⬜ |
+| 15 | Who Turned Out the Lights? | Network traffic analysis with Wireshark | ✅ |
 | 16 | To be updated | Coming soon | ⬜ |
 | 17 | To be updated | Coming soon | ⬜ |
 | 18 | To be updated | Coming soon | ⬜ |
@@ -61,7 +61,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 23 | To be updated | Coming soon | ⬜ |
 | 24 | To be updated | Coming soon | ⬜ |
 
-Progress: 13 / 24 completed
+Progress: 15 / 24 completed
 
 
 
