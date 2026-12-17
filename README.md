@@ -51,7 +51,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 13 | Neighbourhood Watch | Security Operations Centre (SOC)  | ✅ |
 | 14 | The Pickpocket |  See how Malware Affects | ✅ |
 | 15 | Who Turned Out the Lights? | Network traffic analysis with Wireshark | ✅ |
-| 16 | To be updated | Coming soon | ⬜ |
+| 16 | Footprints in the Snow |  SSH brute-force attack through Linux authentication logs. | ✅ |
 | 17 | To be updated | Coming soon | ⬜ |
 | 18 | To be updated | Coming soon | ⬜ |
 | 19 | To be updated | Coming soon | ⬜ |
@@ -61,7 +61,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 23 | To be updated | Coming soon | ⬜ |
 | 24 | To be updated | Coming soon | ⬜ |
 
-Progress: 15 / 24 completed
+Progress: 16 / 24 completed
 
 
 
