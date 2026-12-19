@@ -53,7 +53,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 15 | Who Turned Out the Lights? | Network traffic analysis with Wireshark | ✅ |
 | 16 | Footprints in the Snow |  SSH brute-force attack through Linux authentication logs. | ✅ |
 | 17 | Unwrap the Evidence | Revive their corrupted evidence file and uncover the secrets hidden inside | ✅ |
-| 18 | To be updated | Coming soon | ⬜ |
+| 18 | Homemade | Living Off the Land (LOTL) attacks  | ✅ |
 | 19 | To be updated | Coming soon | ⬜ |
 | 20 | To be updated | Coming soon | ⬜ |
 | 21 | To be updated | Coming soon | ⬜ |
@@ -61,7 +61,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 23 | To be updated | Coming soon | ⬜ |
 | 24 | To be updated | Coming soon | ⬜ |
 
-Progress: 17 / 24 completed
+Progress: 18 / 24 completed
 
 
 
