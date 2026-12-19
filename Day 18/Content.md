@@ -1,4 +1,4 @@
-<img width="818" height="452" alt="image" src="https://github.com/user-attachments/assets/fff168a9-6359-44f4-8f66-e5b457da1e3c" /><img width="1905" height="412" alt="18room" src="https://github.com/user-attachments/assets/e9ce0603-2085-4c16-bb47-47684f0fd3e0" />
+<img width="1905" height="412" alt="18room" src="https://github.com/user-attachments/assets/e9ce0603-2085-4c16-bb47-47684f0fd3e0" />
 
 
 **Day : 18 Homemade**
