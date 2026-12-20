@@ -54,7 +54,7 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 16 | Footprints in the Snow |  SSH brute-force attack through Linux authentication logs. | ✅ |
 | 17 | Unwrap the Evidence | Revive their corrupted evidence file and uncover the secrets hidden inside | ✅ |
 | 18 | Homemade | Living Off the Land (LOTL) attacks  | ✅ |
-| 19 | To be updated | Coming soon | ⬜ |
+| 19 | Battle Plan | how authorised testers use scope, evidence and safe proof to build and report an attack path. | ✅ |
 | 20 | To be updated | Coming soon | ⬜ |
 | 21 | To be updated | Coming soon | ⬜ |
 | 22 | To be updated | Coming soon | ⬜ |
