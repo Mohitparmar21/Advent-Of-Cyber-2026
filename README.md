@@ -55,13 +55,13 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 17 | Unwrap the Evidence | Revive their corrupted evidence file and uncover the secrets hidden inside | ✅ |
 | 18 | Homemade | Living Off the Land (LOTL) attacks  | ✅ |
 | 19 | Battle Plan | how authorised testers use scope, evidence and safe proof to build and report an attack path. | ✅ |
-| 20 | To be updated | Coming soon | ⬜ |
+| 20 | Casing the Joint | Use nmap to scan the server, follow the clues, and knock your way to the flag. | ✅ |
 | 21 | To be updated | Coming soon | ⬜ |
 | 22 | To be updated | Coming soon | ⬜ |
 | 23 | To be updated | Coming soon | ⬜ |
 | 24 | To be updated | Coming soon | ⬜ |
 
-Progress: 18 / 24 completed
+Progress: 20 / 24 completed
 
 
 
