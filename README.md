@@ -56,12 +56,12 @@ With McSkidy back in the SOC (Security Operations Centre), it's time to investig
 | 18 | Homemade | Living Off the Land (LOTL) attacks  | ✅ |
 | 19 | Battle Plan | how authorised testers use scope, evidence and safe proof to build and report an attack path. | ✅ |
 | 20 | Casing the Joint | Use nmap to scan the server, follow the clues, and knock your way to the flag. | ✅ |
-| 21 | To be updated | Coming soon | ⬜ |
-| 22 | To be updated | Coming soon | ⬜ |
-| 23 | To be updated | Coming soon | ⬜ |
-| 24 | To be updated | Coming soon | ⬜ |
+| 21 | Top of the Stairs | Techo has gone rogue. Learn privilege escalation: climb from a low-privilege foothold to root. | ✅ |
+| 22 | Booby-Trapped Invite | Join McSkidy and Echo, as we learn the dangers of indirect prompt injection | ✅ |
+| 23 | IAM Home Alone | basic AWS enumeration and privilege escalation to regain access to your cloud. | ✅ |
+| 24 | Merry Christmas, Ya Filthy Animal | Team up with Echo and use all you’ve learned this month to defeat Techo once and for all! | ✅ |
 
-Progress: 20 / 24 completed
+Progress: 24 / 24 completed
 
 
 
